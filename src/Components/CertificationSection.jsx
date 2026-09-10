@@ -2,6 +2,12 @@ import { ExternalLink } from "lucide-react";
 
 const certifications = [
   {
+    name: "Gemini Enterprise Agent Development",
+    issuer: "Google Cloud",
+    image: "/certification/gemini.png", // Update with your image path
+    credentialUrl: "https://www.credly.com/go/q8EB8zLc", // Add credential link
+  },
+  {
     name: "Claude Certified Architect - Foundations",
     issuer: "Anthropic Certification",
     image: "/certification/claude.png", // Update with your image path

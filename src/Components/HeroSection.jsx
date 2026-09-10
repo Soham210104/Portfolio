@@ -21,9 +21,10 @@ export const HeroSection = () => {
         </h1>
 
         <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in-delay-2">
-          Associate Software Engineer at Accenture with experience in designing and developing scalable backend and full-stack applications. 
-          Skilled in Java, Spring Boot, React, REST APIs, and modern AI technologies, with a strong foundation in Data Structures, Algorithms, 
-          and Object-Oriented Programming.
+          Associate Software Engineer at Accenture, designing and building scalable 
+          full-stack applications using Java, Spring Boot, and the MERN stack. 
+          Strong in REST API development, Data Structures & Algorithms, and 
+          Object-Oriented Design, with hands-on exposure to modern AI technologies.
         </p>
 
 

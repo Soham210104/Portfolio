@@ -8,13 +8,10 @@ const workExperiences = [
     duration: "Nov 2025 - Present",
     description: (
       <ul className="list-disc list-inside space-y-1 text-muted-foreground">
-        <li>Completed structured training in MongoDB, Express.js, React.js, and Node.js with emphasis on full-stack web development.</li>
-        <li>Built hands-on projects implementing RESTful APIs, CRUD operations, and dynamic, responsive user interfaces.</li>
-        <li>Developed backend services using Node.js and Express.js, integrating MongoDB for efficient data management.</li>
-        <li>Acquired practical knowledge of SDLC, Git-based version control, debugging, and Agile methodologies.</li>
-        <li>Worked on Java and Spring Boot application development with a focus on backend services and REST APIs.</li>
-        <li>Implemented database operations using SQL and applied OOP principles to develop maintainable code.</li>
-        <li>Utilized Git, Agile methodologies, and SDLC practices for software development and collaboration.</li>
+        <li>Developed and maintained full-stack web applications using Java, Spring Boot, and REST APIs, along with the MERN stack (MongoDB, Express.js, React.js, Node.js).</li>
+        <li>Designed and implemented RESTful APIs and CRUD operations, integrating backend services with MongoDB and SQL databases for efficient data management.</li>
+        <li>Built dynamic, responsive user interfaces with React.js, applying OOP principles and clean coding practices for scalable, maintainable code.</li>
+        <li>Collaborated in Agile environments, leveraging Git-based version control, debugging, and SDLC practices to deliver production-ready software.</li>
       </ul>
     )
   },
