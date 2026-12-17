@@ -2,6 +2,17 @@ import { ExternalLink } from "lucide-react";
 
 const certifications = [
   {
+    name: "AWS AI Practitioner",
+    issuer: "AWS",
+    image: "/certification/aws.png", // Update with your image path
+    credentialUrl: "https://www.credly.com/badges/1c629e2f-4c44-4ee5-94dd-3b17e46005fe/public_url", // Add credential link
+  },{
+    name: "GitHub Copilot (GH-300)",
+    issuer: "Microsoft",
+    image: "/certification/github.png", // Update with your image path
+    credentialUrl: "https://learn.microsoft.com/en-us/users/ovhalsohamy-2611/credentials/22f2406c50c5bb0", // Add credential link
+  },
+  {
     name: "GitHub Copilot (GH-300)",
     issuer: "Microsoft",
     image: "/certification/github.png", // Update with your image path
