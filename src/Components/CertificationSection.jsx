@@ -13,12 +13,6 @@ const certifications = [
     credentialUrl: "https://learn.microsoft.com/en-us/users/ovhalsohamy-2611/credentials/22f2406c50c5bb0", // Add credential link
   },
   {
-    name: "GitHub Copilot (GH-300)",
-    issuer: "Microsoft",
-    image: "/certification/github.png", // Update with your image path
-    credentialUrl: "https://learn.microsoft.com/en-us/users/ovhalsohamy-2611/credentials/22f2406c50c5bb0", // Add credential link
-  },
-  {
     name: "Gemini Enterprise Agent Development",
     issuer: "Google Cloud",
     image: "/certification/gemini.png", // Update with your image path
